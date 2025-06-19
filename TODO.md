@@ -1,0 +1,2 @@
+- Calculate latency, dropped packets... and other interesting data.
+- Setup nflux to run in a container
