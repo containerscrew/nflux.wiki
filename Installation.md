@@ -20,7 +20,7 @@
 | Linux debian 12           | ✅     | ✅      | `6.1.0-35-cloud-arm64`    |
 
 > [!TIP]
-> If you want to try developing nflux on your Mac OSX, check out the ['Using Mac OSX section' in local dev doc](https://github.com/containerscrew/nflux/wiki/Local-development).
+> If you want to try developing nflux on your Mac OSX, check out the ['Using Mac OSX section' in local dev doc'](https://github.com/containerscrew/nflux/wiki/Local-development).
 
 # Installation
 
