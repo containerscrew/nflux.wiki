@@ -20,7 +20,7 @@
 | Linux debian 12           | ✅     | ✅      | `6.1.0-35-cloud-arm64`    |
 
 > [!TIP]
-> If you want to try nflux on your Mac OSX, check out the ['Using Mac OSX section' in local dev doc](./local_dev.md).
+> If you want to try nflux on your Mac OSX, check out the ['Using Mac OSX section' in local dev doc](https://github.com/containerscrew/nflux/wiki/Local-development).
 
 # Installation
 
@@ -46,7 +46,7 @@ curl --proto '=https' --tlsv1.2 -sSfL https://raw.githubusercontent.com/containe
 
 ## From source
 
-> First of all [setup your local environment](./local_dev.md)
+> First of all [setup your local environment](https://github.com/containerscrew/nflux/wiki/Local-development)
 
 ```shell
 git clone https://github.com/containerscrew/nflux.git && cd nflux/
