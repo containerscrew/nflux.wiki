@@ -14,7 +14,7 @@ eBPF, which stands for [`Extended Berkeley Packet Filter`](https://ebpf.io/), is
 
 Look at what level XDP and TC work:
 
-![tc-example](https://github.com/containerscrew/nflux/examples/tc-example.png)
+![tc-example](https://github.com/containerscrew/nflux/blob/main/examples/tc-example.png?raw=true)
 
 If you'd like to learn more about eBPF, here are some online resources and favorite books to help you continue learning:
 
