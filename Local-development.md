@@ -62,7 +62,7 @@ ip link show dev wlo1 # xdp attached to your interface
 
 For development in a Mac OSX (Apple Silicon) environment, you can use [**lima**](https://github.com/lima-vm/lima) (VM using qemu or Apple silicion virtualization).
 
-See [`examples`](../lima/).
+See [`examples`](https://github.com/containerscrew/nflux/tree/main/lima).
 
 ## Fedora
 
