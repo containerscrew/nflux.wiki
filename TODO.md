@@ -1,2 +1,6 @@
-- Calculate latency, dropped packets... and other interesting data.
-- Setup nflux to run in a container
+- Feature to capture dropped packets
+- Tcpstates like https://eunomia.dev/tutorials/14-tcpstates/
+- Latency (I guess implemented in tcpstates feature)
+- Tracepoint to track connection by pid and process. Similar like in traffic control
+- Nflux inside a container
+- Others?
