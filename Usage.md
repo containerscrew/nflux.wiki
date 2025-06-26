@@ -166,5 +166,5 @@ sudo nflux dropped-pkt
 sudo nflux traffic-control --disable-full-log --log-interval 10 --exclude-ports 22 --disable-udp --with-timer
 sudo nflux traffic-control --disable-egress --with-timer
 sudo nflux traffic-control --disable-egress --listen-port 3306
-sudo nflux trafic-control --disable-ingress --disable-full-log --log-format json --log-interval 10 > /tmp/nflux.log 2>&1
+sudo nflux traffic-control --disable-ingress --disable-full-log --log-format json --log-interval 10 > /tmp/nflux.log 2>&1
 ```
