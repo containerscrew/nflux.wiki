@@ -10,6 +10,7 @@
   - [Available procotols](#available-procotols)
   - [Enable timestamp in log output](#enable-timestamp-in-log-output)
   - [Redirect nflux log to a file](#redirect-nflux-log-to-a-file)
+    - [Sniffing dropped packets](#sniffing-dropped-packets)
   - [Examples](#examples)
 <!-- END OF TOC -->
 
