@@ -19,14 +19,15 @@ Global flags:
 
 ```shell
 sudo nflux --help
-sudo nflux --log-level warn
-sudo nflux --log-format json
+sudo nflux [command] --log-level warn
+sudo nflux [command] --log-format json
+sudo nflux [command] --with-timer
 ```
 
 Then:
 
 ```shell
-sudo nflux FLAGS
+sudo nflux [command] --flags
 ```
 
 By default, everything is enabled. Which means:
@@ -43,19 +44,19 @@ Let's see in the following sections how to customize `nflux`.
 _The program automatically detects your default iface._
 
 ```shell
-sudo nflux -i eth0
+sudo nflux traffic-control -i eth0
 ```
 
 ## Sniffing (only) egress traffic
 
 ```shell
-sudo nflux --disable-ingress
+sudo nflux traffic-control --disable-ingress
 ```
 
 ## Sniffing (only) ingress traffic
 
 ```shell
-sudo nflux --disable-egress
+sudo nflux traffic-control --disable-egress
 ```
 
 ## Packet logging
@@ -81,13 +82,13 @@ curl http://external-ip
 So, if you don't want to log every packet, you can should run the command:
 
 ```shell
-sudo nflux --disable-full-log # default to 5 seconds
+sudo nflux traffic-control --disable-full-log # default to 5 seconds
 ```
 
 Or you can also change the `--log-interval`:
 
 ```shell
-sudo nflux --disable-full-log --log-inveral 3 # every 3 seconds
+sudo nflux traffic-control --disable-full-log --log-inveral 3 # every 3 seconds
 ```
 
 ## Listen specific port
@@ -95,13 +96,13 @@ sudo nflux --disable-full-log --log-inveral 3 # every 3 seconds
 Example, only listening port `3306`:
 
 ```shell
-sudo nflux --listen-port 3306
+sudo nflux traffic-control --listen-port 3306
 ```
 
 ## Exclude ports from the log
 
 ```shell
-sudo nflux --exclude-ports 22,443
+sudo nflux traffic-control --exclude-ports 22,443
 ```
 
 ## Available procotols
@@ -111,15 +112,15 @@ sudo nflux --exclude-ports 22,443
 To disable protocols like `udp`, `icmp`, `tcp`:
 
 ```shell
-sudo nflux --disable-udp
-sudo nflux --disable-icmp
-sudo nflux --disable-tcp
+sudo nflux traffic-control --disable-udp
+sudo nflux traffic-control --disable-icmp
+sudo nflux traffic-control --disable-tcp
 ```
 
 ## Enable timestamp in log output
 
 ```shell
-sufo nflux --disable-ingress --with-timer
+sufo nflux traffic-control --disable-ingress --with-timer
 ```
 
 > Timestamp is disabled in the logger by default for brevity
@@ -130,7 +131,7 @@ sufo nflux --disable-ingress --with-timer
 stdout/stderr). However, you can do something like this:
 
 ```shell
-sudo nflux --disable-ingress --disable-full-log --log-format json --log-interval 10 > /tmp/nflux.log 2>&1
+sudo nflux traffic-control --disable-ingress --disable-full-log --log-format json --log-interval 10 > /tmp/nflux.log 2>&1
 ```
 
 Then, in other terminal:
@@ -155,8 +156,8 @@ tail -f /tmp/nflux.log | jq -r '.dst_ip'
 ## Examples
 
 ```shell
-sudo nflux --disable-full-log --log-interval 10 --exclude-ports 22 --disable-udp --with-timer
-sudo nflux --disable-egress --with-timer
-sudo nflux --disable-egress --listen-port 3306
-sudo nflux --disable-ingress --disable-full-log --log-format json --log-interval 10 > /tmp/nflux.log 2>&1
+sudo nflux traffic-control --disable-full-log --log-interval 10 --exclude-ports 22 --disable-udp --with-timer
+sudo nflux traffic-control --disable-egress --with-timer
+sudo nflux traffic-control --disable-egress --listen-port 3306
+sudo nflux trafic-control --disable-ingress --disable-full-log --log-format json --log-interval 10 > /tmp/nflux.log 2>&1
 ```
