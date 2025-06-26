@@ -1,3 +1,3 @@
 # New to nflux?
 
-Read the [installation](https://github.com/containerscrew/nflux/wiki/Installation) page. If already installed, the [usage](https://github.com/containerscrew/nflux/wiki/Usage) page.
+Read the [installation](https://github.com/containerscrew/nflux/wiki/Installation) page. If already installed, read [how to use](https://github.com/containerscrew/nflux/wiki/Usage) `nflux`.
