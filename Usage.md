@@ -153,6 +153,12 @@ Interactive:
 tail -f /tmp/nflux.log | jq -r '.dst_ip'
 ```
 
+### Sniffing dropped packets
+
+```shell
+sudo nflux dropped-pkt
+```
+
 ## Examples
 
 ```shell
