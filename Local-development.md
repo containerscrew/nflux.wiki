@@ -76,6 +76,13 @@ cargo install bindgen-cli
 cargo install --git https://github.com/aya-rs/aya -- aya-tool
 ```
 
+Generate `vmlinux.rs`: 
+
+```shell
+aya-tool generate /sys/kernel/btf/vmlinux > nflux-ebpf/src/vmlinux.rs
+
+```
+
 pending to finish...
 
 > Official doc: https://aya-rs.dev/book/aya/aya-tool/
