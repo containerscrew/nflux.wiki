@@ -4,6 +4,7 @@
   - [Requirements](#requirements)
   - [Running nflux](#running-nflux)
   - [Debugging](#debugging)
+  - [Bindings](#bindings)
 - [Using Mac OSX?](#using-mac-osx)
   - [Fedora](#fedora)
   - [Ubuntu](#ubuntu)
@@ -57,6 +58,27 @@ cargo build --release
 sudo bpftool prog list # show ebpf running programs
 ip link show dev wlo1 # xdp attached to your interface
 ```
+
+## Bindings
+
+Generate `kernel structure bindings` using `aya-tool`:
+
+Normal usage:
+
+```shell
+bpftool btf dump file /sys/kernel/btf/vmlinux format c > vmlinux.h
+```
+
+Using `aya-tool`:
+
+```shell
+cargo install bindgen-cli
+cargo install --git https://github.com/aya-rs/aya -- aya-tool
+```
+
+pending to finish...
+
+> Official doc: https://aya-rs.dev/book/aya/aya-tool/
 
 # Using Mac OSX?
 
