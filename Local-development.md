@@ -80,7 +80,7 @@ Generate `vmlinux.rs`:
 
 ```shell
 aya-tool generate /sys/kernel/btf/vmlinux > nflux-ebpf/src/vmlinux.rs
-
+aya-tool generate sock > nflux-ebpf/src/vmlinux.rs # generate bindings for sock struct
 ```
 
 pending to finish...
